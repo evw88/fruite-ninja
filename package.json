@@ -1,0 +1,20 @@
+{
+  "name": "fruit-vision-agent",
+  "version": "1.0.0",
+  "description": "Local computer-vision research project for training vision agents on a local Fruit Ninja clone",
+  "scripts": {
+    "simulator": "npm run --prefix apps/simulator dev",
+    "simulator:build": "npm run --prefix apps/simulator build",
+    "simulator:preview": "npm run --prefix apps/simulator preview"
+  },
+  "keywords": [
+    "computer-vision",
+    "yolo",
+    "fruit-ninja",
+    "phaser3",
+    "automation",
+    "reinforcement-learning"
+  ],
+  "author": "",
+  "license": "MIT"
+}

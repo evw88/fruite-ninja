@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.venv/
+.venv_gpu/
+__pycache__/
+*.pyc
+
+# Dart / Flutter tooling
+.dart_tool/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# ML datasets, runs, and weights
+ml/dataset/images/
+ml/dataset/labels/
+ml/data/
+ml/runs/
+runs/
+final_dataset/
+models/
+*.pt
+*.tflite
+*.onnx
+
+# Android build artifacts
+*.apk
+*.aab
+
+# Logs and scratch
+*.log
+scratch/
+.system_generated/
